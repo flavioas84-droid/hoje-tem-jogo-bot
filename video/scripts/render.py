@@ -43,7 +43,7 @@ def lines(data, info):
 
 def frames_for(info, data, secs):
     b = base(info, data); L = lines(data, info)
-    total = int(secs * FPS); per = max(0.8, min(1.6, (secs - 1.5) / max(1, len(L)) - 0.5))  # seconds per line typing
+    total = int(secs * FPS); per = max(0.7, min(1.6, (secs - 3.0) / max(1, len(L)) - 0.5))  # seconds per line typing
     big = fA(135)
     for fi in range(total):
         t = fi / FPS; im = b.copy(); d = ImageDraw.Draw(im)

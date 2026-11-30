@@ -77,32 +77,29 @@ def norm(p):
 
 
 def inicios_paragrafos(paragrafos, wav):
-    """Devolve o segundo em que cada paragrafo comeca, alinhando o texto com o Whisper."""
+    """Segundo em que cada paragrafo comeca: o inicio de frase do Whisper que abre com a mesma palavra,
+    mais perto da estimativa pela proporcao de palavras."""
     from faster_whisper import WhisperModel
-    texto = " ".join(paragrafos)
     modelo = WhisperModel(os.environ.get("WHISPER_MODEL", "small"), device="cpu", compute_type="int8")
-    segs, _ = modelo.transcribe(wav, language="pt", word_timestamps=True, beam_size=5, initial_prompt=texto[:800])
-    ws = [(norm(w.word), w.start) for s in segs for w in s.words if norm(w.word)]
-    orig = texto.split(); a = [norm(x) for x in orig]; b = [x[0] for x in ws]
-    t = [None] * len(orig)
-    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
-        if op in ("equal", "replace"):
-            for k in range(i2 - i1):
-                t[i1 + k] = ws[min(j1 + k, j2 - 1)][1]
-    casadas = sum(1 for x in t if x is not None)
-    print(f"Alinhamento: {casadas}/{len(orig)} palavras")
-    inicios, idx = [], 0
-    for p in paragrafos:
-        n = len(p.split()); val = None
-        for k in range(idx, idx + n):          # primeira palavra com tempo conhecido
-            if t[k] is not None:
-                val = t[k]; break
-        inicios.append(val); idx += n
-    tot = duracao(wav)
-    for i, v in enumerate(inicios):           # completa por proporcao de palavras
-        if v is None:
-            inicios[i] = tot * sum(len(x.split()) for x in paragrafos[:i]) / len(orig)
-    inicios[0] = 0.0
+    segs, _ = modelo.transcribe(wav, language="pt", word_timestamps=True, beam_size=5)
+    ws = [w for sg in segs for w in sg.words if norm(w.word)]
+    frases = []
+    for k, w in enumerate(ws):
+        pausa = w.start - ws[k - 1].end if k else 9
+        prox = norm(ws[k + 1].word) if k + 1 < len(ws) else ""
+        frases.append((w.start, norm(w.word), prox, pausa))
+    tot = duracao(wav); n = [len(x.split()) for x in paragrafos]; tw = sum(n)
+    inicios, ant = [0.0], 0.0
+    for i in range(1, len(paragrafos)):
+        est = 0.6 + (tot - 2.1) * sum(n[:i]) / tw
+        pp = paragrafos[i].split(); p1, p2 = norm(pp[0]), norm(pp[1])
+        cands = [t for t, w, x, pa in frases if t > ant + 2 and w == p1 and (x == p2 or pa > 0.3) and abs(t - est) < 12]
+        if not cands:
+            cands = [t for t, w, x, pa in frases if t > ant + 2 and pa > 0.4 and abs(t - est) < 8]
+        t = min(cands, key=lambda x: abs(x - est)) if cands else est
+        t = max(0.0, t - 0.25)
+        inicios.append(t); ant = t
+        print(f"Paragrafo {i+1}: {t:.1f}s (estimativa {est:.1f}s)")
     return inicios
 
 
