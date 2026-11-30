@@ -1,0 +1,62 @@
+[
+ {
+  "data": "01/12/2026",
+  "data_longa": "Terça, 1º de dezembro de 2026",
+  "competicao": "Premier League",
+  "hora": "17:00",
+  "nome_casa": "Coventry",
+  "nome_fora": "Ipswich",
+  "escudo_casa": "escudos/Coventry.png",
+  "escudo_fora": "escudos/Ipswich.png",
+  "curto_casa": "Coventry",
+  "curto_fora": "Ipswich"
+ },
+ {
+  "data": "01/12/2026",
+  "data_longa": "Terça, 1º de dezembro de 2026",
+  "competicao": "Copa da Alemanha",
+  "hora": "14:00",
+  "nome_casa": "Holstein Kiel",
+  "nome_fora": "Köln",
+  "escudo_casa": "escudos/Holstein_Kiel.png",
+  "escudo_fora": "escudos/FC_Koln.png",
+  "curto_casa": "Kiel",
+  "curto_fora": "Köln"
+ },
+ {
+  "data": "01/12/2026",
+  "data_longa": "Terça, 1º de dezembro de 2026",
+  "competicao": "Copa da Alemanha",
+  "hora": "14:00",
+  "nome_casa": "Stuttgart",
+  "nome_fora": "Dynamo Dresden",
+  "escudo_casa": "escudos/Stuttgart.png",
+  "escudo_fora": "escudos/Dresden.png",
+  "curto_casa": "Stuttgart",
+  "curto_fora": "Dresden"
+ },
+ {
+  "data": "01/12/2026",
+  "data_longa": "Terça, 1º de dezembro de 2026",
+  "competicao": "Copa da Alemanha",
+  "hora": "16:45",
+  "nome_casa": "Bayern de Munique",
+  "nome_fora": "Hertha Berlin",
+  "escudo_casa": "escudos/Bayern_Munich.png",
+  "escudo_fora": "escudos/Hertha.png",
+  "curto_casa": "Bayern",
+  "curto_fora": "Hertha"
+ },
+ {
+  "data": "01/12/2026",
+  "data_longa": "Terça, 1º de dezembro de 2026",
+  "competicao": "Copa da Alemanha",
+  "hora": "16:45",
+  "nome_casa": "Borussia M'gladbach",
+  "nome_fora": "Darmstadt",
+  "escudo_casa": "escudos/Mgladbach.png",
+  "escudo_fora": "escudos/Darmstadt.png",
+  "curto_casa": "Gladbach",
+  "curto_fora": "Darmstadt"
+ }
+]

@@ -1,0 +1,74 @@
+name: Gerar video (YouTube)
+
+on:
+  push:
+    branches: [main]
+    paths: ["video/jogos/**"]
+  workflow_dispatch:
+    inputs:
+      pasta:
+        description: "Pasta dentro de video/jogos/ (ex.: 2026-12-01)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Descobrir pastas
+        id: pastas
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "lista=video/jogos/${{ github.event.inputs.pasta }}" >> "$GITHUB_OUTPUT"
+          else
+            BEFORE="${{ github.event.before }}"
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              L=$(git ls-files video/jogos | cut -d/ -f1-3 | sort -u)
+            else
+              L=$(git diff --name-only "$BEFORE" "${{ github.sha }}" -- video/jogos | cut -d/ -f1-3 | sort -u)
+            fi
+            echo "lista=$(echo $L)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper==1.1.1 pillow
+
+      - name: Cache do Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-pt
+
+      - name: Gerar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for p in ${{ steps.pastas.outputs.lista }}; do
+            [ -d "$p" ] && python video/scripts/gerar.py "$p"
+          done
+
+      - name: Publicar para download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in video/saida/*/; do
+            n=$(basename "$d"); [ -f "$d/$n.mp4" ] || continue
+            gh release create "$n-${{ github.run_number }}" "$d"/*.mp4 $(ls "$d"/*.wav 2>/dev/null) --title "$n" --notes "$(cat "$d"/relatorio.txt)"
+          done

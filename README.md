@@ -8,3 +8,12 @@ Posta no canal t.me/hojetemjogobr os resultados dos jogos da agenda do dia, com 
 - `.github/workflows/resultados.yml`: roda a cada 15 minutos, das 11h às 23h45 (Brasília).
 
 Precisa do segredo `TELEGRAM_TOKEN` em Settings > Secrets and variables > Actions.
+
+## Vídeo do YouTube (pasta `video/`)
+
+Cada pasta em `video/jogos/AAAA-MM-DD/` vira um vídeo 1920x1080 com a narração do Charon:
+- `jogos.json`: competição, horário, times e escudos (em `video/escudos/`)
+- `previsoes.json`: saída do modelo (`video/scripts/modelo.py`)
+- `narracao.txt`: abertura, um parágrafo por jogo (na ordem do jogos.json) e encerramento, separados por linha em branco.
+
+Ao subir a pasta, o workflow "Gerar video (YouTube)" faz a voz numa chamada só ao Gemini TTS. Depois ele sincroniza cada card com o seu parágrafo e publica o MP4 em Releases. Precisa do segredo `GEMINI_API_KEY`; sem ele, o vídeo sai mudo.

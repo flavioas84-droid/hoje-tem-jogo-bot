@@ -1,0 +1,172 @@
+[
+ {
+  "home": "Coventry",
+  "away": "Ipswich",
+  "lam_h": 1.64,
+  "lam_a": 1.29,
+  "placar": "1 x 1",
+  "p_placar": 11,
+  "p_casa": 46,
+  "p_empate": 24,
+  "p_fora": 30,
+  "gols": 2.9,
+  "p_3mais": 56,
+  "p_ambos": 58,
+  "esc": 10.1,
+  "esc_sd": 1.5,
+  "sd_gols_casa": 1.49,
+  "sd_gols_fora": 1.06,
+  "top3": [
+   [
+    "1 x 1",
+    11
+   ],
+   [
+    "2 x 1",
+    9
+   ],
+   [
+    "1 x 0",
+    9
+   ]
+  ],
+  "esc_faixa": "9 a 12",
+  "p_esc_9mais": 68
+ },
+ {
+  "home": "Holstein Kiel",
+  "away": "FC Koln",
+  "lam_h": 1.01,
+  "lam_a": 1.84,
+  "placar": "1 x 1",
+  "p_placar": 11,
+  "p_casa": 21,
+  "p_empate": 23,
+  "p_fora": 57,
+  "gols": 2.9,
+  "p_3mais": 54,
+  "p_ambos": 54,
+  "esc": 10.2,
+  "esc_sd": 1.5,
+  "sd_gols_casa": 1.25,
+  "sd_gols_fora": 1.42,
+  "top3": [
+   [
+    "1 x 1",
+    11
+   ],
+   [
+    "0 x 1",
+    11
+   ],
+   [
+    "1 x 2",
+    10
+   ]
+  ],
+  "esc_faixa": "9 a 12",
+  "p_esc_9mais": 69
+ },
+ {
+  "home": "Stuttgart",
+  "away": "Dresden",
+  "lam_h": 2.78,
+  "lam_a": 1.02,
+  "placar": "2 x 1",
+  "p_placar": 9,
+  "p_casa": 73,
+  "p_empate": 15,
+  "p_fora": 11,
+  "gols": 3.8,
+  "p_3mais": 72,
+  "p_ambos": 60,
+  "esc": 11.1,
+  "esc_sd": 1.7,
+  "sd_gols_casa": 1.51,
+  "sd_gols_fora": 0.85,
+  "top3": [
+   [
+    "2 x 1",
+    9
+   ],
+   [
+    "2 x 0",
+    9
+   ],
+   [
+    "3 x 1",
+    8
+   ]
+  ],
+  "esc_faixa": "10 a 13",
+  "p_esc_9mais": 78
+ },
+ {
+  "home": "Bayern Munich",
+  "away": "Hertha",
+  "lam_h": 2.76,
+  "lam_a": 0.87,
+  "placar": "2 x 0",
+  "p_placar": 10,
+  "p_casa": 76,
+  "p_empate": 14,
+  "p_fora": 9,
+  "gols": 3.6,
+  "p_3mais": 70,
+  "p_ambos": 54,
+  "esc": 10.8,
+  "esc_sd": 1.5,
+  "sd_gols_casa": 2.32,
+  "sd_gols_fora": 1.25,
+  "top3": [
+   [
+    "2 x 0",
+    10
+   ],
+   [
+    "3 x 0",
+    9
+   ],
+   [
+    "2 x 1",
+    9
+   ]
+  ],
+  "esc_faixa": "9 a 12",
+  "p_esc_9mais": 75
+ },
+ {
+  "home": "M'gladbach",
+  "away": "Darmstadt",
+  "lam_h": 2.62,
+  "lam_a": 0.97,
+  "placar": "2 x 0",
+  "p_placar": 9,
+  "p_casa": 72,
+  "p_empate": 16,
+  "p_fora": 12,
+  "gols": 3.6,
+  "p_3mais": 69,
+  "p_ambos": 58,
+  "esc": 10.8,
+  "esc_sd": 1.7,
+  "sd_gols_casa": 1.35,
+  "sd_gols_fora": 1.25,
+  "top3": [
+   [
+    "2 x 0",
+    9
+   ],
+   [
+    "2 x 1",
+    9
+   ],
+   [
+    "3 x 0",
+    8
+   ]
+  ],
+  "esc_faixa": "9 a 12",
+  "p_esc_9mais": 75
+ }
+]
