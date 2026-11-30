@@ -124,7 +124,12 @@ def main(pasta):
              "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
              "adelay=600,apad=pad_dur=1.5,loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "24000", "-ac", "1", wav])
         os.remove(bruto)
-        ini = inicios_paragrafos(paragrafos, wav)
+        try:
+            ini = inicios_paragrafos(paragrafos, wav)
+        except Exception as e:  # sem Whisper: divide pelo numero de palavras
+            print("Alinhamento falhou, uso proporcao de palavras:", e)
+            tw = sum(len(x.split()) for x in paragrafos); T = duracao(wav)
+            ini = [T * sum(len(x.split()) for x in paragrafos[:i]) / tw for i in range(len(paragrafos))]
         tot = duracao(wav)
         cortes = ini[1:] + [tot]
         tempos = [cortes[0]] + [cortes[i + 1] - cortes[i] for i in range(len(info))] + [tot - cortes[len(info)]]
