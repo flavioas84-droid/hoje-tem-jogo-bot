@@ -1,0 +1,81 @@
+[
+ {
+  "liga": "Mexicano",
+  "hora": "00:00",
+  "casa": "Cruz Azul",
+  "fora": "León",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png",
+  "tv": "SportyNet e YouTube (SportyNet)"
+ },
+ {
+  "liga": "Campeonato Turco",
+  "hora": "13:00",
+  "casa": "Göztepe",
+  "fora": "Trabzonspor",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "Serie A",
+  "hora": "14:30",
+  "casa": "Lecce",
+  "fora": "Atalanta",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+  "tv": "YouTube (ESPN Brasil) e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "Campeonato Turco",
+  "hora": "15:00",
+  "casa": "Beşiktaş",
+  "fora": "Galatasaray",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "Serie A",
+  "hora": "16:45",
+  "casa": "Cagliari",
+  "fora": "Milan",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "tv": "YouTube (CazéTV) e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "La Liga",
+  "hora": "17:00",
+  "casa": "Espanyol",
+  "fora": "Getafe",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+  "tv": "YouTube (CazéTV)",
+  "rodada": 14
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Benfica",
+  "fora": "Famalicão",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 12
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Casa Pia",
+  "fora": "Braga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "tv": "YouTube (ESPN Brasil) e Disney+",
+  "rodada": 12
+ }
+]
