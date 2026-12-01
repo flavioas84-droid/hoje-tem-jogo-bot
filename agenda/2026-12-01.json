@@ -1,0 +1,75 @@
+[
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Antequera",
+  "fora": "Levante",
+  "lc": "local/antequera.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Reus",
+  "fora": "Racing Santander",
+  "lc": "local/reus.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Extremadura",
+  "fora": "Betis",
+  "lc": "local/extremadura.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "tv": "ESPN 2 e Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Europa",
+  "fora": "Rayo Vallecano",
+  "lc": "local/europa.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Cartagena",
+  "fora": "Elche",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Gimnástica Torrelavega",
+  "fora": "Alavés",
+  "lc": "local/gimnastica.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Numancia",
+  "fora": "Athletic Bilbao",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:00",
+  "casa": "Coventry City",
+  "fora": "Ipswich Town",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 13
+ }
+]
