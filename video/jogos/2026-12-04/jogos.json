@@ -1,0 +1,74 @@
+[
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "Superliga Turca",
+  "hora": "14:00",
+  "nome_casa": "Galatasaray",
+  "nome_fora": "Rizespor",
+  "escudo_casa": "escudos/Galatasaray.png",
+  "escudo_fora": "escudos/Rizespor.png",
+  "curto_casa": "Galatasaray",
+  "curto_fora": "Rizespor"
+ },
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "Bundesliga",
+  "hora": "16:30",
+  "nome_casa": "Bayern de Munique",
+  "nome_fora": "Paderborn",
+  "escudo_casa": "escudos/Bayern_Munich.png",
+  "escudo_fora": "escudos/Paderborn.png",
+  "curto_casa": "Bayern",
+  "curto_fora": "Paderborn"
+ },
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "Serie A",
+  "hora": "16:45",
+  "nome_casa": "Bologna",
+  "nome_fora": "Roma",
+  "escudo_casa": "escudos/Bologna.png",
+  "escudo_fora": "escudos/Roma.png",
+  "curto_casa": "Bologna",
+  "curto_fora": "Roma"
+ },
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "Ligue 1",
+  "hora": "16:45",
+  "nome_casa": "Toulouse",
+  "nome_fora": "Paris Saint-Germain",
+  "escudo_casa": "escudos/Toulouse.png",
+  "escudo_fora": "escudos/PSG.png",
+  "curto_casa": "Toulouse",
+  "curto_fora": "PSG"
+ },
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "La Liga",
+  "hora": "17:00",
+  "nome_casa": "Alavés",
+  "nome_fora": "Espanyol",
+  "escudo_casa": "escudos/Alaves.png",
+  "escudo_fora": "escudos/Espanyol.png",
+  "curto_casa": "Alavés",
+  "curto_fora": "Espanyol"
+ },
+ {
+  "data": "04/12/2026",
+  "data_longa": "Sexta, 4 de dezembro de 2026",
+  "competicao": "Liga Portugal",
+  "hora": "17:15",
+  "nome_casa": "Sporting",
+  "nome_fora": "Marítimo",
+  "escudo_casa": "escudos/Sporting.png",
+  "escudo_fora": "escudos/Maritimo.png",
+  "curto_casa": "Sporting",
+  "curto_fora": "Marítimo"
+ }
+]
