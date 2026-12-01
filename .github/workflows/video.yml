@@ -70,5 +70,5 @@ jobs:
         run: |
           for d in video/saida/*/; do
             n=$(basename "$d"); [ -f "$d/$n.mp4" ] || continue
-            gh release create "$n-${{ github.run_number }}" "$d"/*.mp4 $(ls "$d"/*.wav 2>/dev/null) --title "$n" --notes "$(cat "$d"/relatorio.txt)"
+            gh release create "$n-${{ github.run_number }}" "$d"/*.mp4 $(ls "$d"/*.wav "$d"/tempos.json 2>/dev/null) --title "$n" --notes "$(cat "$d"/relatorio.txt)"
           done

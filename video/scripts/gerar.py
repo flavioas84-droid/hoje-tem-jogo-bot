@@ -5,6 +5,8 @@ Uso: python scripts/gerar.py videos/<pasta>
 narracao.txt: paragrafos separados por linha em branco.
   1o paragrafo = abertura (falada sobre o card do 1o jogo; o video ja abre no 1o jogo), depois 1 paragrafo por jogo (mesma ordem do jogos.json), ultimo = encerramento.
 Sem GEMINI_API_KEY, gera o video mudo com 11 s por jogo.
+Refazer sem nova chamada TTS: REUSAR_WAV=<narracao.wav> e <pasta>/tempos.json (lista salva em saida/ a cada execucao).
+Exporta em 4K (3840x2160, upscale lanczos dos cards 1080p) para o YouTube dar mais qualidade.
 """
 import base64, difflib, json, os, re, subprocess, sys, time, unicodedata, wave
 import urllib.request, urllib.error
@@ -112,7 +114,11 @@ def main(pasta):
     saida = os.path.join(RAIZ, "saida", nome); os.makedirs(saida, exist_ok=True)
     rel = [f"Video {nome}: {len(info)} jogos"]
     wav = None
-    if os.environ.get("GEMINI_API_KEY"):
+    if os.environ.get("REUSAR_WAV"):
+        wav = os.environ["REUSAR_WAV"]
+        tempos = json.load(open(os.path.join(pasta, "tempos.json"), encoding="utf-8"))
+        rel.append(f"Narracao reaproveitada ({duracao(wav):.0f} s)")
+    elif os.environ.get("GEMINI_API_KEY"):
         if len(paragrafos) != len(info) + 2:
             raise SystemExit(f"narracao.txt tem {len(paragrafos)} paragrafos; esperado {len(info) + 2} (abertura + jogos + encerramento)")
         cfg = ler_config(); bruto = os.path.join(saida, "_bruto.wav"); wav = os.path.join(saida, f"{nome}.wav")
@@ -131,12 +137,13 @@ def main(pasta):
         cortes = ini[1:] + [tot]
         tempos = [cortes[0]] + [cortes[i + 1] - cortes[i] for i in range(len(info))] + [tot - cortes[len(info)]]
         rel.append(f"Narracao: {cfg.get('voz')} ({modelo}), {tot:.0f} s")
+        json.dump([round(t, 3) for t in tempos], open(os.path.join(saida, "tempos.json"), "w"))
     else:
         tempos = [3.0] + [11.0] * len(info) + [3.0]
         rel.append("Sem GEMINI_API_KEY: video mudo")
     mp4 = os.path.join(saida, f"{nome}.mp4"); mudo = os.path.join(saida, "_mudo.mp4")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{R.W}x{R.H}",
-                          "-r", str(R.FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", mudo],
+                          "-r", str(R.FPS), "-i", "-", "-vf", "scale=3840:2160:flags=lanczos", "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "18", "-pix_fmt", "yuv420p", mudo],
                          stdin=subprocess.PIPE)
     # Sem capa de abertura: o video ja comeca no card do 1o jogo, e a abertura e falada sobre ele.
     for k, (i, d) in enumerate(zip(info, dados)):
