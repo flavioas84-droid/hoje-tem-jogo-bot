@@ -1,0 +1,50 @@
+[
+ {
+  "data": "03/12/2026",
+  "data_longa": "Quinta, 3 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "11:40",
+  "nome_casa": "Al Shabab",
+  "nome_fora": "Al Ettifaq",
+  "escudo_casa": "escudos/Al_Shabab.png",
+  "escudo_fora": "escudos/Al_Ettifaq.png",
+  "curto_casa": "Al Shabab",
+  "curto_fora": "Al Ettifaq"
+ },
+ {
+  "data": "03/12/2026",
+  "data_longa": "Quinta, 3 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "11:45",
+  "nome_casa": "Al-Taawoun",
+  "nome_fora": "Abha",
+  "escudo_casa": "escudos/Al_Taawoun.png",
+  "escudo_fora": "escudos/Abha.png",
+  "curto_casa": "Al-Taawoun",
+  "curto_fora": "Abha"
+ },
+ {
+  "data": "03/12/2026",
+  "data_longa": "Quinta, 3 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "14:30",
+  "nome_casa": "Al Hilal",
+  "nome_fora": "Al Diriyah",
+  "escudo_casa": "escudos/Al_Hilal.png",
+  "escudo_fora": "escudos/Al_Diriyah.png",
+  "curto_casa": "Al Hilal",
+  "curto_fora": "Al Diriyah"
+ },
+ {
+  "data": "03/12/2026",
+  "data_longa": "Quinta, 3 de dezembro de 2026",
+  "competicao": "Premier League",
+  "hora": "17:00",
+  "nome_casa": "Tottenham",
+  "nome_fora": "Fulham",
+  "escudo_casa": "escudos/Tottenham.png",
+  "escudo_fora": "escudos/Fulham.png",
+  "curto_casa": "Tottenham",
+  "curto_fora": "Fulham"
+ }
+]
