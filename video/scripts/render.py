@@ -41,14 +41,15 @@ def lines(data, info):
         ('Escanteios previstos', f"{int(round(data['esc']))}  (faixa provável: {data['esc_faixa']})", 1),
     ]
 
-def frames_for(info, data, secs):
+def frames_for(info, data, secs, espera=0.0):
+    """Card do jogo por `secs` segundos; a digitacao so comeca depois de `espera` (abertura falada sobre o 1o card)."""
     b = base(info, data); L = lines(data, info)
-    total = int(secs * FPS); per = max(0.7, min(1.6, (secs - 3.0) / max(1, len(L)) - 0.5))  # seconds per line typing
+    total = int(secs * FPS); per = max(0.7, min(1.6, (secs - espera - 3.0) / max(1, len(L)) - 0.5))  # seconds per line typing
     big = fA(135)
     for fi in range(total):
         t = fi / FPS; im = b.copy(); d = ImageDraw.Draw(im)
         for n, (lab, val, kind) in enumerate(L):
-            start = 0.6 + n * (per + 0.5)
+            start = espera + 0.6 + n * (per + 0.5)
             if t < start: break
             k = min(len(val), int((t - start) / per * len(val)) + 1)
             txt = val[:k]

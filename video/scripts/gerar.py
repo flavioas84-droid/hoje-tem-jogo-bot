@@ -3,7 +3,7 @@
 
 Uso: python scripts/gerar.py videos/<pasta>
 narracao.txt: paragrafos separados por linha em branco.
-  1o paragrafo = abertura (capa), depois 1 paragrafo por jogo (mesma ordem do jogos.json), ultimo = encerramento.
+  1o paragrafo = abertura (falada sobre o card do 1o jogo; o video ja abre no 1o jogo), depois 1 paragrafo por jogo (mesma ordem do jogos.json), ultimo = encerramento.
 Sem GEMINI_API_KEY, gera o video mudo com 11 s por jogo.
 """
 import base64, difflib, json, os, re, subprocess, sys, time, unicodedata, wave
@@ -138,10 +138,10 @@ def main(pasta):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{R.W}x{R.H}",
                           "-r", str(R.FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", mudo],
                          stdin=subprocess.PIPE)
-    capa = R.capa(info[0].get("data_longa")).tobytes()
-    for _ in range(int(tempos[0] * R.FPS)): p.stdin.write(capa)
+    # Sem capa de abertura: o video ja comeca no card do 1o jogo, e a abertura e falada sobre ele.
     for k, (i, d) in enumerate(zip(info, dados)):
-        for im in R.frames_for(i, d, tempos[k + 1]): p.stdin.write(im.tobytes())
+        espera = tempos[0] if k == 0 else 0.0
+        for im in R.frames_for(i, d, tempos[k + 1] + espera, espera): p.stdin.write(im.tobytes())
         rel.append(f"{i['nome_casa']} x {i['nome_fora']}: {d['placar']} ({tempos[k + 1]:.1f} s)")
     fim = R.capa("Até a próxima!").tobytes()
     for _ in range(int(tempos[-1] * R.FPS)): p.stdin.write(fim)

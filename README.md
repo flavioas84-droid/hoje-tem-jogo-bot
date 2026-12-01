@@ -14,6 +14,6 @@ Precisa do segredo `TELEGRAM_TOKEN` em Settings > Secrets and variables > Action
 Cada pasta em `video/jogos/AAAA-MM-DD/` vira um vídeo 1920x1080 com a narração do Charon:
 - `jogos.json`: competição, horário, times e escudos (em `video/escudos/`)
 - `previsoes.json`: saída do modelo (`video/scripts/modelo.py`)
-- `narracao.txt`: abertura, um parágrafo por jogo (na ordem do jogos.json) e encerramento, separados por linha em branco.
+- `narracao.txt`: abertura (falada já sobre o card do 1º jogo, sem capa), um parágrafo por jogo (na ordem do jogos.json) e encerramento, separados por linha em branco.
 
 Ao subir a pasta, o workflow "Gerar video (YouTube)" faz a voz numa chamada só ao Gemini TTS. Depois ele sincroniza cada card com o seu parágrafo e publica o MP4 em Releases. Precisa do segredo `GEMINI_API_KEY`; sem ele, o vídeo sai mudo.
