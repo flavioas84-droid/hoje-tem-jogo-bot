@@ -1,0 +1,122 @@
+[
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Athletico-PR",
+  "nome_fora": "São Paulo",
+  "escudo_casa": "escudos/Athletico_PR.png",
+  "escudo_fora": "escudos/Sao_Paulo.png",
+  "curto_casa": "Athletico-PR",
+  "curto_fora": "São Paulo"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Bahia",
+  "nome_fora": "Atlético-MG",
+  "escudo_casa": "escudos/Bahia.png",
+  "escudo_fora": "escudos/Atletico_MG.png",
+  "curto_casa": "Bahia",
+  "curto_fora": "Atlético-MG"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Cruzeiro",
+  "nome_fora": "Internacional",
+  "escudo_casa": "escudos/Cruzeiro.png",
+  "escudo_fora": "escudos/Internacional.png",
+  "curto_casa": "Cruzeiro",
+  "curto_fora": "Internacional"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Flamengo",
+  "nome_fora": "Chapecoense",
+  "escudo_casa": "escudos/Flamengo.png",
+  "escudo_fora": "escudos/Chapecoense.png",
+  "curto_casa": "Flamengo",
+  "curto_fora": "Chapecoense"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Grêmio",
+  "nome_fora": "Mirassol",
+  "escudo_casa": "escudos/Gremio.png",
+  "escudo_fora": "escudos/Mirassol.png",
+  "curto_casa": "Grêmio",
+  "curto_fora": "Mirassol"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Palmeiras",
+  "nome_fora": "Coritiba",
+  "escudo_casa": "escudos/Palmeiras.png",
+  "escudo_fora": "escudos/Coritiba.png",
+  "curto_casa": "Palmeiras",
+  "curto_fora": "Coritiba"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Red Bull Bragantino",
+  "nome_fora": "Fluminense",
+  "escudo_casa": "escudos/Bragantino.png",
+  "escudo_fora": "escudos/Fluminense.png",
+  "curto_casa": "Bragantino",
+  "curto_fora": "Fluminense"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Remo",
+  "nome_fora": "Corinthians",
+  "escudo_casa": "escudos/Remo.png",
+  "escudo_fora": "escudos/Corinthians.png",
+  "curto_casa": "Remo",
+  "curto_fora": "Corinthians"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Santos",
+  "nome_fora": "Botafogo",
+  "escudo_casa": "escudos/Santos.png",
+  "escudo_fora": "escudos/Botafogo.png",
+  "curto_casa": "Santos",
+  "curto_fora": "Botafogo"
+ },
+ {
+  "data": "02/12/2026",
+  "data_longa": "Quarta, 2 de dezembro de 2026",
+  "competicao": "Brasileirão Série A",
+  "hora": "21:30",
+  "nome_casa": "Vasco",
+  "nome_fora": "Vitória",
+  "escudo_casa": "escudos/Vasco.png",
+  "escudo_fora": "escudos/Vitoria.png",
+  "curto_casa": "Vasco",
+  "curto_fora": "Vitória"
+ }
+]
