@@ -1,0 +1,104 @@
+[
+ {
+  "liga": "MLS",
+  "hora": "00:00",
+  "casa": "San Jose Earthquakes",
+  "fora": "Houston Dynamo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
+  "tv": "Apple TV"
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "11:40",
+  "casa": "Al Shabab",
+  "fora": "Al Ettifaq",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+  "tv": "YouTube (GOAT)",
+  "rodada": 14
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:30",
+  "casa": "Al Hilal",
+  "fora": "Al Diriyah",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+  "tv": "XSports, BandSports e YouTube (GOAT)",
+  "rodada": 14
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Atlético Paso",
+  "fora": "Sevilla",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21717.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+  "tv": "ESPN 4 e Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Real Ávila",
+  "fora": "Getafe",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/22439.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Amorebieta",
+  "fora": "Osasuna",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/12587.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "CD Coria",
+  "fora": "Málaga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20821.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Real Jaén",
+  "fora": "Valencia",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5401.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+  "tv": "ESPN 4 e Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Zaragoza",
+  "fora": "Burgos",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:00",
+  "casa": "Tottenham",
+  "fora": "Fulham",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "Campeonato Uruguaio",
+  "hora": "20:00",
+  "casa": "Liverpool",
+  "fora": "Peñarol",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+  "tv": "Disney+"
+ }
+]
