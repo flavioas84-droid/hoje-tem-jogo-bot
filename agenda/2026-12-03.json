@@ -100,5 +100,14 @@
   "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
   "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
   "tv": "Disney+"
+ },
+ {
+  "liga": "Copa da Itália",
+  "hora": "17:00",
+  "casa": "Juventus",
+  "fora": "Sassuolo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+  "tv": "SportyNet (TV e YouTube)"
  }
 ]
