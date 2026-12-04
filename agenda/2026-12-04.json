@@ -1,0 +1,160 @@
+[
+ {
+  "liga": "Mexicano",
+  "hora": "00:00",
+  "casa": "Monterrey",
+  "fora": "Chivas Guadalajara",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+  "tv": "SportyNet e YouTube (SportyNet)"
+ },
+ {
+  "liga": "J1 League",
+  "hora": "06:30",
+  "casa": "FC Tokyo",
+  "fora": "Kawasaki Frontale",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3384.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7112.png",
+  "tv": "YouTube (Canal GOAT)",
+  "rodada": 18
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "09:55",
+  "casa": "Al Khaleej",
+  "fora": "Al Ittihad",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+  "tv": "BandSports e YouTube (GOAT)",
+  "rodada": 14
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "12:15",
+  "casa": "Al Ahli",
+  "fora": "Al-Faisaly",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+  "tv": "SporTV 2",
+  "rodada": 14
+ },
+ {
+  "liga": "Campeonato Turco",
+  "hora": "14:00",
+  "casa": "Galatasaray",
+  "fora": "Rizespor",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 14
+ },
+ {
+  "liga": "2. Bundesliga",
+  "hora": "14:30",
+  "casa": "Arminia Bielefeld",
+  "fora": "Dynamo Dresden",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+  "tv": "YouTube (Jovem Pan Esportes)",
+  "rodada": 14
+ },
+ {
+  "liga": "2. Bundesliga",
+  "hora": "14:30",
+  "casa": "Energie Cottbus",
+  "fora": "Osnabrück",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/123.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
+  "tv": "Onefootball",
+  "rodada": 14
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:30",
+  "casa": "Al Nassr",
+  "fora": "Al Qadsiah",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+  "tv": "XSports, SporTV 2 e YouTube (GOAT)",
+  "rodada": 14
+ },
+ {
+  "liga": "Bundesliga",
+  "hora": "16:30",
+  "casa": "Bayern de Munique",
+  "fora": "Paderborn",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+  "tv": "SporTV e YouTube (Jovem Pan Esportes)",
+  "rodada": 12
+ },
+ {
+  "liga": "Serie B",
+  "hora": "16:30",
+  "casa": "Pisa",
+  "fora": "Sampdoria",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+  "tv": "SportyNet e YouTube (SportyNet)",
+  "rodada": 15
+ },
+ {
+  "liga": "Ligue 1",
+  "hora": "16:45",
+  "casa": "Toulouse",
+  "fora": "PSG",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "tv": "XSports e YouTube (CazéTV)",
+  "rodada": 13
+ },
+ {
+  "liga": "Serie A",
+  "hora": "16:45",
+  "casa": "Bologna",
+  "fora": "Roma",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 14
+ },
+ {
+  "liga": "Championship",
+  "hora": "17:00",
+  "casa": "Sheffield United",
+  "fora": "West Ham",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+  "tv": "ESPN 2 e Disney+",
+  "rodada": 19
+ },
+ {
+  "liga": "La Liga",
+  "hora": "17:00",
+  "casa": "Alavés",
+  "fora": "Espanyol",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "tv": "YouTube (CazéTV)",
+  "rodada": 15
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Sporting CP",
+  "fora": "Marítimo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 13
+ },
+ {
+  "liga": "Campeonato Peruano",
+  "hora": "22:30",
+  "casa": "Universitário",
+  "fora": "Sport Huancayo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/10318.png",
+  "tv": "YouTube (Canal Gol BR)"
+ }
+]
