@@ -13,7 +13,7 @@ CHAT = "-1003873202735"
 LIGAS = {"Premier League": "eng.1", "Championship": "eng.2", "League One": "eng.3",
          "Bundesliga": "ger.1", "2. Bundesliga": "ger.2", "Brasileirão Série A": "bra.1",
          "Brasileirão Série B": "bra.2", "La Liga": "esp.1", "La Liga 2": "esp.2",
-         "Ligue 1": "fra.1", "Serie A": "ita.1", "Serie B": "ita.2", "Copa da Itália": "ita.coppa_italia",
+         "Ligue 1": "fra.1", "Serie A": "ita.1", "Serie B": "ita.2", "Copa da Itália": "ita.coppa_italia", "Copa da Inglaterra": "eng.fa", "Campeonato Escocês": "sco.1",
          "Liga Portugal": "por.1", "Saudi Pro League": "ksa.1",
          "Libertadores": "conmebol.libertadores", "Sul-Americana": "conmebol.sudamericana",
          "Copa do Brasil": "bra.copa_do_brazil", "Champions League": "uefa.champions",
