@@ -1,0 +1,93 @@
+[
+ {
+  "liga": "Champions League",
+  "hora": "14:45",
+  "casa": "Viking",
+  "fora": "Feyenoord",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+  "tv": "Space e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "14:45",
+  "casa": "Villarreal",
+  "fora": "Sabah",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+  "tv": "TNT e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "AEK",
+  "fora": "Galatasaray",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Roma",
+  "fora": "Sporting",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Aston Villa",
+  "fora": "PSG",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "tv": "YouTube (TNT Sports) e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Barcelona",
+  "fora": "Manchester City",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "tv": "SBT, TNT e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Bayern de Munique",
+  "fora": "Slavia Praga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Manchester United",
+  "fora": "RB Leipzig",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+  "tv": "Space e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Napoli",
+  "fora": "Club Brugge",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Championship",
+  "hora": "17:00",
+  "casa": "West Ham",
+  "fora": "Middlesbrough",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 20
+ }
+]
