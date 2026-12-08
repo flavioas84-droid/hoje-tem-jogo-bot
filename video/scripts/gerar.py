@@ -122,7 +122,25 @@ def main(pasta):
         if len(paragrafos) != len(info) + 2:
             raise SystemExit(f"narracao.txt tem {len(paragrafos)} paragrafos; esperado {len(info) + 2} (abertura + jogos + encerramento)")
         cfg = ler_config(); bruto = os.path.join(saida, "_bruto.wav"); wav = os.path.join(saida, f"{nome}.wav")
-        modelo = gerar_audio("\n\n".join(paragrafos), cfg, bruto)
+        # Narracao longa (> ~1000 palavras) faz o TTS pular trechos: gera em partes e junta (1 chamada por parte)
+        grupos, atual = [], []
+        for p in paragrafos:
+            if atual and sum(len(x.split()) for x in atual + [p]) > int(os.environ.get("MAX_PALAVRAS_TTS", "1000")):
+                grupos.append(atual); atual = []
+            atual.append(p)
+        grupos.append(atual)
+        if len(grupos) == 1:
+            modelo = gerar_audio("\n\n".join(paragrafos), cfg, bruto)
+        else:
+            partes = []
+            for g, grupo in enumerate(grupos):
+                arq = os.path.join(saida, f"_parte{g}.wav"); modelo = gerar_audio("\n\n".join(grupo), cfg, arq)
+                with wave.open(arq) as w: taxa = w.getframerate(); partes.append(w.readframes(w.getnframes()))
+                os.remove(arq)
+            with wave.open(bruto, "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(taxa)
+                w.writeframes((b"\x00\x00" * int(taxa * 0.7)).join(partes))
+            print(f"Narracao gerada em {len(grupos)} partes")
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", bruto, "-af",
              "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
              "adelay=600,apad=pad_dur=1.5,loudnorm=I=-16:TP=-1.5:LRA=7", "-ar", "24000", "-ac", "1", wav])
