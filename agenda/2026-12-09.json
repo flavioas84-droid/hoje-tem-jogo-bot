@@ -1,0 +1,113 @@
+[
+ {
+  "liga": "Champions League",
+  "hora": "14:45",
+  "casa": "Betis",
+  "fora": "Como",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+  "tv": "TNT e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "14:45",
+  "casa": "Slovan Bratislava",
+  "fora": "Shakhtar",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+  "tv": "Space e HBO Max"
+ },
+ {
+  "liga": "La Liga",
+  "hora": "16:00",
+  "casa": "Rayo Vallecano",
+  "fora": "Athletic Bilbao",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "tv": "YouTube (CazéTV)",
+  "rodada": 15
+ },
+ {
+  "liga": "Serie B",
+  "hora": "16:00",
+  "casa": "Palermo",
+  "fora": "Cremonese",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+  "tv": "SportyNet e YouTube (SportyNet)",
+  "rodada": 16
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Arsenal",
+  "fora": "Real Madrid",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Dortmund",
+  "fora": "Inter de Milão",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "LASK",
+  "fora": "Fenerbahçe",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Lens",
+  "fora": "Bodo/Glimt",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Liverpool",
+  "fora": "FC Porto",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "tv": "TNT, YouTube (TNT Sports) e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "PSV Eindhoven",
+  "fora": "Atlético de Madrid",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "tv": "Space e HBO Max"
+ },
+ {
+  "liga": "Champions League",
+  "hora": "17:00",
+  "casa": "Stuttgart",
+  "fora": "Lille",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+  "tv": "HBO Max"
+ },
+ {
+  "liga": "Championship",
+  "hora": "17:00",
+  "casa": "Southampton",
+  "fora": "Burnley",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 20
+ }
+]
