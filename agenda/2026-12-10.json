@@ -1,0 +1,139 @@
+[
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:30",
+  "casa": "Al Diriyah",
+  "fora": "Al Fayha",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+  "tv": "YouTube (Canal GOAT)",
+  "rodada": 15
+ },
+ {
+  "liga": "Conference League",
+  "hora": "14:45",
+  "casa": "Riga",
+  "fora": "Atalanta",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "14:45",
+  "casa": "Hapoel Beer Sheva",
+  "fora": "Juventus",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "14:45",
+  "casa": "Jagiellonia",
+  "fora": "Crystal Palace",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "14:45",
+  "casa": "Olympique de Marseille",
+  "fora": "Celta de Vigo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "14:45",
+  "casa": "Omonia",
+  "fora": "Celtic",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Brighton",
+  "fora": "Monaco",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Milan",
+  "fora": "Sunderland",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Bournemouth",
+  "fora": "Viktoria Plzeň",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Bayer Leverkusen",
+  "fora": "Beşiktaş",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+  "tv": "YouTube (CNN Esportes)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Benfica",
+  "fora": "OFI Crete",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Lyon",
+  "fora": "Union Saint-Gilloise",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Europa League",
+  "hora": "17:00",
+  "casa": "Real Sociedad",
+  "fora": "Torreense",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "League One",
+  "hora": "17:00",
+  "casa": "Leicester",
+  "fora": "Sheffield Wednesday",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 19
+ },
+ {
+  "liga": "Mexicano",
+  "hora": "23:00",
+  "casa": "Cruz Azul",
+  "fora": "Guadalajara",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
+  "tv": "SportyNet e YouTube (SportyNet)"
+ }
+]
