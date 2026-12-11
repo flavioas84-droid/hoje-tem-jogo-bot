@@ -1,0 +1,132 @@
+[
+ {
+  "liga": "Saudi Pro League",
+  "hora": "11:50",
+  "casa": "Al Kholood",
+  "fora": "Al Hilal",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+  "tv": "XSports e YouTube (GOAT)",
+  "rodada": 15
+ },
+ {
+  "liga": "Campeonato Turco",
+  "hora": "14:00",
+  "casa": "Çorum",
+  "fora": "Amedspor",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+  "tv": "Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "2. Bundesliga",
+  "hora": "14:30",
+  "casa": "Magdeburg",
+  "fora": "Nürnberg",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/269.png",
+  "tv": "YouTube (Romário TV)",
+  "rodada": 15
+ },
+ {
+  "liga": "2. Bundesliga",
+  "hora": "14:30",
+  "casa": "Arminia Bielefeld",
+  "fora": "Kaiserslautern",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
+  "tv": "YouTube (Jovem Pan Esportes)",
+  "rodada": 15
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:30",
+  "casa": "Al Ittihad",
+  "fora": "Al Ahli",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+  "tv": "XSports e YouTube (GOAT)",
+  "rodada": 15
+ },
+ {
+  "liga": "Eerste Divisie",
+  "hora": "16:00",
+  "casa": "Almere",
+  "fora": "VVV-Venlo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3731.png",
+  "tv": "YouTube (Link Sport Club)",
+  "rodada": 19
+ },
+ {
+  "liga": "Eerste Divisie",
+  "hora": "16:00",
+  "casa": "Heracles",
+  "fora": "Volendam",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3708.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png",
+  "tv": "YouTube (Link Sport Club)",
+  "rodada": 19
+ },
+ {
+  "liga": "Bundesliga",
+  "hora": "16:30",
+  "casa": "Hamburgo",
+  "fora": "Schalke 04",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+  "tv": "SporTV 3, SportyNet e YouTube (SportyNet)",
+  "rodada": 13
+ },
+ {
+  "liga": "Ligue 1",
+  "hora": "16:45",
+  "casa": "Auxerre",
+  "fora": "Toulouse",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+  "tv": "CazéTV, CNN Esportes e Itatiaia",
+  "rodada": 14
+ },
+ {
+  "liga": "Serie A",
+  "hora": "16:45",
+  "casa": "Udinese",
+  "fora": "Frosinone",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Championship",
+  "hora": "17:00",
+  "casa": "Bolton",
+  "fora": "Wrexham",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 21
+ },
+ {
+  "liga": "La Liga",
+  "hora": "17:00",
+  "casa": "Elche",
+  "fora": "Sevilla",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+  "tv": "CazéTV",
+  "rodada": 16
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Académico Viseu",
+  "fora": "Arouca",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+  "tv": "Disney+",
+  "rodada": 14
+ }
+]
