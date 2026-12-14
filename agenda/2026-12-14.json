@@ -1,0 +1,62 @@
+[
+ {
+  "liga": "Campeonato Turco",
+  "hora": "14:00",
+  "casa": "Gaziantep",
+  "fora": "Beşiktaş",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+  "tv": "Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Serie A",
+  "hora": "14:30",
+  "casa": "Atalanta",
+  "fora": "Genoa",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+  "tv": "SportyNet, YouTube e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Serie A",
+  "hora": "16:45",
+  "casa": "Juventus",
+  "fora": "Monza",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+  "tv": "CazéTV e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "La Liga",
+  "hora": "17:00",
+  "casa": "Espanyol",
+  "fora": "Celta de Vigo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+  "tv": "CazéTV",
+  "rodada": 16
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:00",
+  "casa": "Hull City",
+  "fora": "Tottenham",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Benfica",
+  "fora": "Braga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 14
+ }
+]
