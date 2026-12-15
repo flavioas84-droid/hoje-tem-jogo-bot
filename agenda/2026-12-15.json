@@ -1,0 +1,85 @@
+[
+ {
+  "liga": "Saudi Pro League",
+  "hora": "11:50",
+  "casa": "Al Hazem",
+  "fora": "Al Qadsiah",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+  "tv": "YouTube (Canal GOAT)",
+  "rodada": 16
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:30",
+  "casa": "Al Ahli",
+  "fora": "Al Ettifaq",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+  "tv": "SporTV e YouTube (Canal GOAT)",
+  "rodada": 16
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Europa",
+  "fora": "Málaga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21290.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Zamora",
+  "fora": "Betis",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/17565.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "tv": "ESPN 2 e Disney+"
+ },
+ {
+  "liga": "Copa da Itália",
+  "hora": "17:00",
+  "casa": "Bologna",
+  "fora": "Palermo",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+  "tv": "SportyNet e YouTube (SportyNet)"
+ },
+ {
+  "liga": "Copa da Liga Inglesa",
+  "hora": "17:00",
+  "casa": "Manchester City",
+  "fora": "Bradford",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+  "tv": "ESPN 4 e Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Antequera",
+  "fora": "Villarreal",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/9449.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Cartagena",
+  "fora": "Sevilla",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Zaragoza",
+  "fora": "Barcelona",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "tv": "ESPN e Disney+"
+ }
+]
