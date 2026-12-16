@@ -1,1 +1,1 @@
-[{"message_id": 1373, "data": "2026-12-16", "tipo": "agenda"}, {"message_id": 1375, "data": "2026-12-16", "tipo": "escalacao", "jogos": ["2026-12-16|7115|22167"]}]
+[{"message_id": 1373, "data": "2026-12-16", "tipo": "agenda"}, {"message_id": 1375, "data": "2026-12-16", "tipo": "escalacao", "jogos": ["2026-12-16|7115|22167"]}, {"message_id": 1376, "data": "2026-12-16", "tipo": "enquete", "inicio": "2026-12-16T13:00:00-03:00", "jogo": "Al-Fayha x Al-Nassr"}, {"message_id": 1377, "data": "2026-12-16", "tipo": "noticia", "noticia": "17645797"}]
