@@ -29,7 +29,7 @@ def base(info):
 
 def linhas(data, info):
     hc, af = info.get('curto_casa', info['nome_casa']), info.get('curto_fora', info['nome_fora'])
-    return [('PLACAR MAIS PROVÁVEL', data['placar'], 0),
+    return [('PLACAR PROJETADO', data['placar'], 0),
             (hc, f"{data['p_casa']}%", 1), ('Empate', f"{data['p_empate']}%", 1), (af, f"{data['p_fora']}%", 1),
             ('Gols previstos', str(data['gols']).replace('.', ','), 1), ('Chance de 3 ou mais', f"{data['p_3mais']}%", 1)]
 

@@ -35,7 +35,7 @@ def base(info, data):
 def lines(data, info):
     hc, af = info.get('curto_casa', info['nome_casa']), info.get('curto_fora', info['nome_fora'])
     return [
-        ('Placar mais provável', data['placar'], 0),
+        ('Placar projetado', data['placar'], 0),
         ('Chances', f"{hc} {data['p_casa']}%  ·  Empate {data['p_empate']}%  ·  {af} {data['p_fora']}%", 1),
         ('Gols previstos', f"{str(data['gols']).replace('.', ',')}  (chance de 3 ou mais: {data['p_3mais']}%)", 1),
     ] + ([('Escanteios previstos', f"{int(round(data['esc']))}  (faixa provável: {data['esc_faixa']})", 1)] if 'esc' in data else [])
