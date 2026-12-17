@@ -1,0 +1,229 @@
+[
+ {
+  "liga": "Saudi Pro League",
+  "hora": "11:45",
+  "casa": "Al-Riyadh",
+  "fora": "Al-Ittihad",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+  "tv": "YouTube (GOAT)",
+  "rodada": 16
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "13:00",
+  "casa": "Al-Hilal",
+  "fora": "Abha",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+  "tv": "XSports e YouTube (GOAT)",
+  "rodada": 16
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Cádiz",
+  "fora": "Sporting Gijón",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "15:00",
+  "casa": "Andorra",
+  "fora": "Tenerife",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Ajax",
+  "fora": "Getafe",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Monaco",
+  "fora": "Lincoln Red Imps",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Atalanta",
+  "fora": "Mjällby",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Borac",
+  "fora": "Riga",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Braga",
+  "fora": "Egnatia",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "CSKA Sofia",
+  "fora": "Thun",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Lugano",
+  "fora": "Sint-Truiden",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Midtjylland",
+  "fora": "Hajduk Split",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Nordsjælland",
+  "fora": "KuPS Kuopio",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Twente",
+  "fora": "Kairat Almaty",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Inter d'Escaldes",
+  "fora": "AGF",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Jablonec",
+  "fora": "Iberia 1999",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Gent",
+  "fora": "Brann",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Kauno Zalgiris",
+  "fora": "Freiburg",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Pafos",
+  "fora": "Hearts",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Panathinaikos",
+  "fora": "Brighton",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Estrela Vermelha",
+  "fora": "Trabzonspor",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Conference League",
+  "hora": "17:00",
+  "casa": "Universitatea Craiova",
+  "fora": "Copenhague",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+  "tv": "YouTube (CazéTV)"
+ },
+ {
+  "liga": "Copa da Liga Inglesa",
+  "hora": "17:00",
+  "casa": "Fleetwood",
+  "fora": "Everton",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+  "tv": "ESPN 4 e Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Granada",
+  "fora": "Athletic Bilbao",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "tv": "Disney+"
+ },
+ {
+  "liga": "Copa do Rei",
+  "hora": "17:00",
+  "casa": "Real Ávila",
+  "fora": "Real Madrid",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/22439.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "tv": "ESPN e Disney+"
+ }
+]
