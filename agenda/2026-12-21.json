@@ -1,0 +1,80 @@
+[
+ {
+  "liga": "Saudi Pro League",
+  "hora": "11:45",
+  "casa": "Al Riyadh",
+  "fora": "Al Hilal",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+  "tv": "YouTube (Canal GOAT) e BandSports"
+ },
+ {
+  "liga": "Campeonato Turco",
+  "hora": "14:00",
+  "casa": "Trabzonspor",
+  "fora": "Kocaelispor",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+  "tv": "ESPN 3 e Disney+",
+  "rodada": 16
+ },
+ {
+  "liga": "Saudi Pro League",
+  "hora": "14:00",
+  "casa": "Al Ittihad",
+  "fora": "Al Shabab",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+  "tv": "XSports e sportv2"
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "15:45",
+  "casa": "Rio Ave",
+  "fora": "Benfica",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "La Liga 2",
+  "hora": "16:30",
+  "casa": "Celta Fortuna",
+  "fora": "Eldense",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
+  "tv": "DAZN",
+  "rodada": 19
+ },
+ {
+  "liga": "La Liga",
+  "hora": "17:00",
+  "casa": "Athletic Bilbao",
+  "fora": "Betis",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "tv": "SportyNet e YouTube",
+  "rodada": 17
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:00",
+  "casa": "Chelsea",
+  "fora": "Aston Villa",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 16
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:45",
+  "casa": "Famalicão",
+  "fora": "Porto",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 15
+ }
+]
