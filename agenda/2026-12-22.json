@@ -1,1 +1,31 @@
-[{"liga": "Liga Portugal", "hora": "15:45", "casa": "Braga", "fora": "Académico de Viseu", "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png", "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png", "tv": "ESPN 4 e Disney+", "rodada": 15}, {"liga": "Liga Portugal", "hora": "17:45", "casa": "Sporting", "fora": "Estoril", "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png", "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png", "tv": "ESPN e Disney+", "rodada": 15}]
+[
+ {
+  "liga": "Liga Portugal",
+  "hora": "15:45",
+  "casa": "Braga",
+  "fora": "Académico de Viseu",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:45",
+  "casa": "Sporting",
+  "fora": "Estoril",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 15
+ },
+ {
+  "liga": "Supercopa da Itália",
+  "hora": "17:00",
+  "casa": "Inter de Milão",
+  "fora": "Lazio",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+  "tv": "SportyNet e YouTube (SportyNet)"
+ }
+]
