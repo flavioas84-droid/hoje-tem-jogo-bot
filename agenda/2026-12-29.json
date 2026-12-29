@@ -1,0 +1,62 @@
+[
+ {
+  "liga": "Championship",
+  "hora": "15:00",
+  "casa": "Wrexham",
+  "fora": "Blackburn",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 24
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Hull City",
+  "fora": "Leeds",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "tv": "Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Tottenham",
+  "fora": "Brighton",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Championship",
+  "hora": "17:15",
+  "casa": "Southampton",
+  "fora": "West Ham",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+  "tv": "Disney+",
+  "rodada": 24
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:15",
+  "casa": "Everton",
+  "fora": "Manchester City",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:45",
+  "casa": "Benfica",
+  "fora": "Sporting",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "tv": "ESPN 3 e Disney+",
+  "rodada": 16
+ }
+]
