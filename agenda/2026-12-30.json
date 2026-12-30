@@ -1,0 +1,102 @@
+[
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Coventry City",
+  "fora": "Brentford",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+  "tv": "Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Crystal Palace",
+  "fora": "Bournemouth",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "tv": "YouTube (ESPN Brasil) e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Fulham",
+  "fora": "Arsenal",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "tv": "ESPN e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Manchester United",
+  "fora": "Sunderland",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "tv": "ESPN 2 e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "16:30",
+  "casa": "Newcastle",
+  "fora": "Nottingham Forest",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+  "tv": "Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Campeonato Escocês",
+  "hora": "16:45",
+  "casa": "Dundee United",
+  "fora": "Celtic",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+  "tv": "YouTube (Canal Gol BR)",
+  "rodada": 21
+ },
+ {
+  "liga": "Campeonato Escocês",
+  "hora": "16:45",
+  "casa": "Rangers",
+  "fora": "Dundee",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+  "tv": "YouTube (Canal Gol BR)",
+  "rodada": 21
+ },
+ {
+  "liga": "Liga Portugal",
+  "hora": "17:15",
+  "casa": "Estoril",
+  "fora": "Alverca",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+  "tv": "Disney+",
+  "rodada": 16
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:15",
+  "casa": "Aston Villa",
+  "fora": "Liverpool",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "tv": "ESPN 4 e Disney+",
+  "rodada": 18
+ },
+ {
+  "liga": "Premier League",
+  "hora": "17:15",
+  "casa": "Ipswich",
+  "fora": "Chelsea",
+  "lc": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "lf": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "tv": "YouTube (CazéTV) e Disney+",
+  "rodada": 18
+ }
+]
