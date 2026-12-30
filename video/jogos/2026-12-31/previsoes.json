@@ -1,0 +1,98 @@
+[
+ {
+  "lam_h": 1.62,
+  "lam_a": 1.56,
+  "placar": "1 x 1",
+  "p_casa": 39,
+  "p_empate": 24,
+  "p_fora": 37,
+  "gols": 3.2,
+  "p_3mais": 62,
+  "home": "Felgueiras",
+  "away": "Estrela da Amadora"
+ },
+ {
+  "lam_h": 1.54,
+  "lam_a": 1.29,
+  "placar": "2 x 1",
+  "p_casa": 43,
+  "p_empate": 25,
+  "p_fora": 32,
+  "gols": 2.8,
+  "p_3mais": 54,
+  "home": "Al-Ettifaq",
+  "away": "Al-Fayha"
+ },
+ {
+  "lam_h": 2.04,
+  "lam_a": 1.76,
+  "placar": "2 x 1",
+  "p_casa": 45,
+  "p_empate": 21,
+  "p_fora": 34,
+  "gols": 3.8,
+  "p_3mais": 73,
+  "home": "Al-Kholood",
+  "away": "Al-Hazem"
+ },
+ {
+  "lam_h": 2.0,
+  "lam_a": 1.15,
+  "placar": "2 x 1",
+  "p_casa": 57,
+  "p_empate": 21,
+  "p_fora": 21,
+  "gols": 3.2,
+  "p_3mais": 61,
+  "home": "Al-Ittihad",
+  "away": "Al-Taawoun"
+ },
+ {
+  "lam_h": 1.21,
+  "lam_a": 1.68,
+  "placar": "1 x 2",
+  "p_casa": 28,
+  "p_empate": 24,
+  "p_fora": 48,
+  "gols": 2.9,
+  "p_3mais": 55,
+  "home": "Cavalier",
+  "away": "Mount Pleasant"
+ },
+ {
+  "lam_h": 1.33,
+  "lam_a": 1.01,
+  "placar": "2 x 0",
+  "p_casa": 44,
+  "p_empate": 28,
+  "p_fora": 28,
+  "gols": 2.3,
+  "p_3mais": 41,
+  "home": "Portmore United",
+  "away": "Arnett Gardens"
+ },
+ {
+  "lam_h": 1.41,
+  "lam_a": 1.19,
+  "placar": "2 x 1",
+  "p_casa": 42,
+  "p_empate": 26,
+  "p_fora": 32,
+  "gols": 2.6,
+  "p_3mais": 48,
+  "home": "Racing United",
+  "away": "Molynes United"
+ },
+ {
+  "lam_h": 1.14,
+  "lam_a": 1.28,
+  "placar": "0 x 2",
+  "p_casa": 33,
+  "p_empate": 27,
+  "p_fora": 40,
+  "gols": 2.4,
+  "p_3mais": 44,
+  "home": "Tivoli Gardens",
+  "away": "Tru-Juice"
+ }
+]

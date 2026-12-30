@@ -1,0 +1,98 @@
+[
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Taça de Portugal",
+  "hora": "08:00",
+  "nome_casa": "Felgueiras",
+  "nome_fora": "Estrela da Amadora",
+  "escudo_casa": "escudos/Felgueiras.png",
+  "escudo_fora": "escudos/Estrela.png",
+  "curto_casa": "Felgueiras",
+  "curto_fora": "Estrela"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "10:10",
+  "nome_casa": "Al-Ettifaq",
+  "nome_fora": "Al-Fayha",
+  "escudo_casa": "escudos/Al_Ettifaq.png",
+  "escudo_fora": "escudos/Al_Fayha.png",
+  "curto_casa": "Al-Ettifaq",
+  "curto_fora": "Al-Fayha"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "12:10",
+  "nome_casa": "Al-Kholood",
+  "nome_fora": "Al-Hazem",
+  "escudo_casa": "escudos/Al_Kholood.png",
+  "escudo_fora": "escudos/Al_Hazem.png",
+  "curto_casa": "Al-Kholood",
+  "curto_fora": "Al-Hazem"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Liga Saudita",
+  "hora": "14:00",
+  "nome_casa": "Al-Ittihad",
+  "nome_fora": "Al-Taawoun",
+  "escudo_casa": "escudos/Al_Ittihad.png",
+  "escudo_fora": "escudos/Al_Taawoun.png",
+  "curto_casa": "Al-Ittihad",
+  "curto_fora": "Al-Taawoun"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Campeonato Jamaicano",
+  "hora": "17:00",
+  "nome_casa": "Cavalier",
+  "nome_fora": "Mount Pleasant",
+  "escudo_casa": "escudos/Cavalier.png",
+  "escudo_fora": "escudos/Mount_Pleasant.png",
+  "curto_casa": "Cavalier",
+  "curto_fora": "Mount Pleasant"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Campeonato Jamaicano",
+  "hora": "17:00",
+  "nome_casa": "Portmore United",
+  "nome_fora": "Arnett Gardens",
+  "escudo_casa": "escudos/Portmore.png",
+  "escudo_fora": "escudos/Arnett_Gardens.png",
+  "curto_casa": "Portmore",
+  "curto_fora": "Arnett"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Campeonato Jamaicano",
+  "hora": "17:00",
+  "nome_casa": "Racing United",
+  "nome_fora": "Molynes United",
+  "escudo_casa": "escudos/Racing_United.png",
+  "escudo_fora": "escudos/Molynes.png",
+  "curto_casa": "Racing",
+  "curto_fora": "Molynes"
+ },
+ {
+  "data": "31/12/2026",
+  "data_longa": "Quinta-feira, 31 de dezembro de 2026",
+  "competicao": "Campeonato Jamaicano",
+  "hora": "17:00",
+  "nome_casa": "Tivoli Gardens",
+  "nome_fora": "Tru-Juice",
+  "escudo_casa": "escudos/Tivoli.png",
+  "escudo_fora": "escudos/Tru_Juice.png",
+  "curto_casa": "Tivoli",
+  "curto_fora": "Tru-Juice"
+ }
+]
