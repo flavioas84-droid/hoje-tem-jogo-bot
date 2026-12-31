@@ -1,1 +1,1 @@
-[{"message_id": 1623, "data": "2026-12-31", "tipo": "agenda"}, {"message_id": 1625, "data": "2026-12-31", "tipo": "escalacao", "jogos": ["2026-12-31|8363|21827"]}]
+[{"message_id": 1623, "data": "2026-12-31", "tipo": "agenda"}, {"message_id": 1625, "data": "2026-12-31", "tipo": "escalacao", "jogos": ["2026-12-31|8363|21827"]}, {"message_id": 1626, "data": "2026-12-31", "tipo": "enquete", "inicio": "2026-12-31T14:00:00-03:00", "jogo": "Al Ittihad x Al Taawoun"}, {"message_id": 1627, "data": "2026-12-31", "tipo": "noticia", "noticia": "17689638"}]
