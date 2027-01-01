@@ -1,1 +1,1 @@
-[{"message_id": 1631, "data": "2027-01-01", "tipo": "agenda"}, {"message_id": 1633, "data": "2027-01-01", "tipo": "escalacao", "jogos": ["2027-01-01|391|380"]}]
+[{"message_id": 1631, "data": "2027-01-01", "tipo": "agenda"}, {"message_id": 1633, "data": "2027-01-01", "tipo": "escalacao", "jogos": ["2027-01-01|391|380"]}, {"message_id": 1634, "data": "2027-01-01", "tipo": "enquete", "inicio": "2027-01-01T17:00:00-03:00", "jogo": "Leeds x Everton"}, {"message_id": 1635, "data": "2027-01-01", "tipo": "noticia", "noticia": "17678803"}]
